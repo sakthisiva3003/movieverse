@@ -1,0 +1,144 @@
+/* Container with background image and blur overlay */
+.login-container {
+  position: relative;
+  height: 90vh;
+  width: 50%;
+  background: url('/Images/wed.webp') center center / cover no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  overflow: hidden;
+}
+
+.login-container::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  backdrop-filter: blur(12px);
+  background-color: rgba(0, 0, 0, 0.65);
+  z-index: 1;
+}
+
+/* Login box with subtle animation */
+.login-box {
+  position: relative;
+  z-index: 2;
+  background-color: rgba(34, 34, 34, 0.9);
+  padding: 35px 40px;
+  border-radius: 14px;
+  width: 320px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.75);
+  color: white;
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.85);
+  animation: zoomIn 0.5s ease forwards;
+  transition: transform 0.3s ease;
+}
+
+.login-box:hover {
+  transform: scale(1.03);
+}
+
+/* Zoom in animation */
+@keyframes zoomIn {
+  from {
+    transform: scale(0.85);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+/* Header */
+.login-box h2 {
+  margin-bottom: 25px;
+  text-align: center;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  font-size: 1.7rem;
+  text-transform: uppercase;
+  color: #f39c12;
+  text-shadow: 0 0 8px #f39c12aa;
+}
+
+/* Inputs */
+.login-box input {
+  width: 90%;
+  padding: 12px 15px;
+  margin-bottom: 18px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  background-color: #2e2e2e;
+  color: white;
+  transition: box-shadow 0.3s ease, background-color 0.3s ease;
+  outline: none;
+  box-shadow: inset 0 0 6px #222;
+}
+
+/* Input placeholder */
+.login-box input::placeholder {
+  color: #bbb;
+  font-style: italic;
+}
+
+/* Input focus effect */
+.login-box input:focus {
+  background-color: #3a3a3a;
+  box-shadow: 0 0 10px 3px #f39c12;
+  color: white;
+}
+
+/* Button */
+.login-box button {
+  width: 100%;
+  padding: 12px 15px;
+  background: linear-gradient(45deg, #f39c12, #e67e22);
+  border: none;
+  color: white;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  border-radius: 8px;
+  transition: background 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: 0 6px 18px rgba(243, 156, 18, 0.7);
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+/* Button hover */
+.login-box button:hover {
+  background: linear-gradient(45deg, #e67e22, #d35400);
+  box-shadow: 0 8px 25px rgba(211, 84, 0, 0.9);
+}
+
+/* Error message */
+.error {
+  color: #ff6b6b;
+  margin-bottom: 12px;
+  text-align: center;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  text-shadow: 0 0 3px #ff6b6bcc;
+}
+
+/* Responsive: smaller screens */
+@media (max-width: 400px) {
+  .login-box {
+    width: 90%;
+    padding: 30px 25px;
+  }
+
+  .login-box h2 {
+    font-size: 1.4rem;
+  }
+
+  .login-box input, .login-box button {
+    font-size: 14px;
+    padding: 10px 12px;
+  }
+}

@@ -1,0 +1,75 @@
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 98%;               /* 👈 Make navbar stretch across full width */
+  background-color: #111;
+  padding: 12px 20px;
+  color: white;
+}
+
+/* Make all 3 sections take equal space */
+.nav-section {
+  flex: 1;
+  display: flex;
+  align-items: center;
+}
+
+/* Left aligns left content */
+.nav-left {
+  justify-content: flex-start;
+}
+
+/* Center aligns search box in the middle */
+.nav-center {
+  justify-content: center;
+}
+
+/* Right aligns right content */
+.nav-right {
+  justify-content: flex-end;
+}
+
+/* Common nav links */
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 400px;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links li {
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.nav-links li:hover {
+  color: #f39c12;
+}
+
+/* Search box */
+.search-box {
+  display: flex;
+}
+
+.search-box input {
+  width: 260px;
+  padding: 6px 10px;
+  border-radius: 4px 0 0 4px;
+  border: none;
+  outline: none;
+}
+
+.search-box button {
+  padding: 6px 12px;
+  border: none;
+  background-color: #f39c12;
+  color: white;
+  cursor: pointer;
+  border-radius: 0 4px 4px 0;
+}
+
+.search-box button:hover {
+  background-color: #d35400;
+}

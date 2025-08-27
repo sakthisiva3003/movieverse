@@ -1,0 +1,22 @@
+.trending {
+  margin: 20px;
+}
+
+.trending h2 {
+  color: white;
+  margin-bottom: 10px;
+}
+
+.trending-card {
+  background-color: #1e2633;
+  padding: 10px;
+  border-radius: 8px;
+  text-align: center;
+  color: white;
+}
+
+.trending-card img {
+  width: 200px;
+  border-radius: 8px;
+  margin-bottom: 8px;
+}
